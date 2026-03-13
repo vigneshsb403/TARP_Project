@@ -1,0 +1,46 @@
+{
+  "cascade_rules": {
+    "surgery": {
+      "downstream_department_type": "general_ward",
+      "lag_hours": 3,
+      "intensity_multiplier": 1.5,
+      "window_hours": 4,
+      "description": "Post-op ward surge after surgical procedures"
+    },
+    "chemotherapy": {
+      "downstream_department_type": "general_ward",
+      "lag_hours": 2,
+      "intensity_multiplier": 1.3,
+      "window_hours": 6,
+      "description": "Observation period in general ward after chemo"
+    },
+    "cath_lab": {
+      "downstream_department_type": "icu",
+      "lag_hours": 1,
+      "intensity_multiplier": 1.8,
+      "window_hours": 4,
+      "description": "ICU monitoring after cardiac catheterisation"
+    },
+    "endoscopy": {
+      "downstream_department_type": "general_ward",
+      "lag_hours": 1,
+      "intensity_multiplier": 1.1,
+      "window_hours": 2,
+      "description": "Short recovery period in general ward post-endoscopy"
+    },
+    "dialysis": {
+      "downstream_department_type": null,
+      "lag_hours": null,
+      "intensity_multiplier": null,
+      "window_hours": null,
+      "description": "No downstream cascade — patient returns to base unit"
+    },
+    "clinic": {
+      "downstream_department_type": null,
+      "lag_hours": null,
+      "intensity_multiplier": null,
+      "window_hours": null,
+      "description": "Outpatient clinic — no inpatient downstream cascade"
+    }
+  }
+}

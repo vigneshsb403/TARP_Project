@@ -1,0 +1,2 @@
+# This directory contains trained ML model files
+# .pt, .pth, .pkl files are gitignored

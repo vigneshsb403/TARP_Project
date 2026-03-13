@@ -1,0 +1,284 @@
+{
+  "news": {
+    "name": "National Early Warning Score",
+    "version": "NEWS2",
+    "parameters": {
+      "respiration_rate": {
+        "ranges": [
+          {"min": null, "max": 8, "score": 3},
+          {"min": 9, "max": 11, "score": 1},
+          {"min": 12, "max": 20, "score": 0},
+          {"min": 21, "max": 24, "score": 2},
+          {"min": 25, "max": null, "score": 3}
+        ]
+      },
+      "spo2_scale1": {
+        "ranges": [
+          {"min": null, "max": 91, "score": 3},
+          {"min": 92, "max": 93, "score": 2},
+          {"min": 94, "max": 95, "score": 1},
+          {"min": 96, "max": null, "score": 0}
+        ]
+      },
+      "spo2_scale2": {
+        "ranges": [
+          {"min": null, "max": 83, "score": 3},
+          {"min": 84, "max": 85, "score": 2},
+          {"min": 86, "max": 87, "score": 1},
+          {"min": 88, "max": 92, "score": 0},
+          {"min": 93, "max": 94, "score": 1},
+          {"min": 95, "max": 96, "score": 2},
+          {"min": 97, "max": null, "score": 3}
+        ],
+        "note": "Use scale 2 for patients at risk of hypercapnic respiratory failure"
+      },
+      "supplemental_oxygen": {
+        "on_oxygen": 2,
+        "room_air": 0
+      },
+      "systolic_bp": {
+        "ranges": [
+          {"min": null, "max": 90, "score": 3},
+          {"min": 91, "max": 100, "score": 2},
+          {"min": 101, "max": 110, "score": 1},
+          {"min": 111, "max": 219, "score": 0},
+          {"min": 220, "max": null, "score": 3}
+        ]
+      },
+      "heart_rate": {
+        "ranges": [
+          {"min": null, "max": 40, "score": 3},
+          {"min": 41, "max": 50, "score": 1},
+          {"min": 51, "max": 90, "score": 0},
+          {"min": 91, "max": 110, "score": 1},
+          {"min": 111, "max": 130, "score": 2},
+          {"min": 131, "max": null, "score": 3}
+        ]
+      },
+      "consciousness": {
+        "alert": 0,
+        "voice": 3,
+        "pain": 3,
+        "unresponsive": 3,
+        "new_confusion": 3
+      },
+      "temperature": {
+        "ranges": [
+          {"min": null, "max": 35.0, "score": 3},
+          {"min": 35.1, "max": 36.0, "score": 1},
+          {"min": 36.1, "max": 38.0, "score": 0},
+          {"min": 38.1, "max": 39.0, "score": 1},
+          {"min": 39.1, "max": null, "score": 2}
+        ]
+      }
+    },
+    "risk_thresholds": {
+      "low": {"min": 0, "max": 4},
+      "low_medium": {"min": 5, "max": 6, "note": "or 3 in any single parameter"},
+      "medium": {"min": 7, "max": 8},
+      "high": {"min": 9, "max": null}
+    }
+  },
+  "mews": {
+    "name": "Modified Early Warning Score",
+    "parameters": {
+      "systolic_bp": {
+        "ranges": [
+          {"min": null, "max": 70, "score": 3},
+          {"min": 71, "max": 80, "score": 2},
+          {"min": 81, "max": 100, "score": 1},
+          {"min": 101, "max": 199, "score": 0},
+          {"min": 200, "max": null, "score": 2}
+        ]
+      },
+      "heart_rate": {
+        "ranges": [
+          {"min": null, "max": 40, "score": 2},
+          {"min": 41, "max": 50, "score": 1},
+          {"min": 51, "max": 100, "score": 0},
+          {"min": 101, "max": 110, "score": 1},
+          {"min": 111, "max": 129, "score": 2},
+          {"min": 130, "max": null, "score": 3}
+        ]
+      },
+      "respiration_rate": {
+        "ranges": [
+          {"min": null, "max": 8, "score": 2},
+          {"min": 9, "max": 14, "score": 0},
+          {"min": 15, "max": 20, "score": 1},
+          {"min": 21, "max": 29, "score": 2},
+          {"min": 30, "max": null, "score": 3}
+        ]
+      },
+      "temperature": {
+        "ranges": [
+          {"min": null, "max": 35.0, "score": 2},
+          {"min": 35.1, "max": 38.4, "score": 0},
+          {"min": 38.5, "max": null, "score": 2}
+        ]
+      },
+      "avpu": {
+        "alert": 0,
+        "voice": 1,
+        "pain": 2,
+        "unresponsive": 3
+      }
+    },
+    "risk_thresholds": {
+      "low": {"min": 0, "max": 2},
+      "medium": {"min": 3, "max": 4},
+      "high": {"min": 5, "max": null}
+    }
+  },
+  "sofa": {
+    "name": "Sequential Organ Failure Assessment",
+    "parameters": {
+      "respiration_pao2_fio2": {
+        "ranges": [
+          {"min": 400, "max": null, "score": 0},
+          {"min": 300, "max": 399, "score": 1},
+          {"min": 200, "max": 299, "score": 2},
+          {"min": 100, "max": 199, "score": 3, "note": "with respiratory support"},
+          {"min": null, "max": 99, "score": 4, "note": "with respiratory support"}
+        ]
+      },
+      "coagulation_platelets": {
+        "ranges": [
+          {"min": 150, "max": null, "score": 0},
+          {"min": 100, "max": 149, "score": 1},
+          {"min": 50, "max": 99, "score": 2},
+          {"min": 20, "max": 49, "score": 3},
+          {"min": null, "max": 19, "score": 4}
+        ],
+        "unit": "10^3/mm3"
+      },
+      "liver_bilirubin": {
+        "ranges": [
+          {"min": null, "max": 1.2, "score": 0},
+          {"min": 1.2, "max": 1.9, "score": 1},
+          {"min": 2.0, "max": 5.9, "score": 2},
+          {"min": 6.0, "max": 11.9, "score": 3},
+          {"min": 12.0, "max": null, "score": 4}
+        ],
+        "unit": "mg/dL"
+      },
+      "cardiovascular_map": {
+        "ranges": [
+          {"min": 70, "max": null, "score": 0, "note": "no hypotension"},
+          {"min": null, "max": 69, "score": 1, "note": "MAP < 70"},
+          {"dopamine_low": true, "score": 2, "note": "dopamine <= 5 or dobutamine"},
+          {"dopamine_high": true, "score": 3, "note": "dopamine > 5 or epi/norepi <= 0.1"},
+          {"vasopressor_high": true, "score": 4, "note": "dopamine > 15 or epi/norepi > 0.1"}
+        ]
+      },
+      "cns_gcs": {
+        "ranges": [
+          {"min": 15, "max": 15, "score": 0},
+          {"min": 13, "max": 14, "score": 1},
+          {"min": 10, "max": 12, "score": 2},
+          {"min": 6, "max": 9, "score": 3},
+          {"min": null, "max": 5, "score": 4}
+        ]
+      },
+      "renal_creatinine": {
+        "ranges": [
+          {"min": null, "max": 1.2, "score": 0},
+          {"min": 1.2, "max": 1.9, "score": 1},
+          {"min": 2.0, "max": 3.4, "score": 2},
+          {"min": 3.5, "max": 4.9, "score": 3},
+          {"min": 5.0, "max": null, "score": 4}
+        ],
+        "unit": "mg/dL",
+        "alternate_urine_output": {
+          "ranges": [
+            {"min": 500, "max": null, "score": 0},
+            {"min": 200, "max": 499, "score": 3},
+            {"min": null, "max": 199, "score": 4}
+          ],
+          "unit": "mL/day"
+        }
+      }
+    },
+    "mortality_risk": {
+      "0-6": "< 10%",
+      "7-9": "15-20%",
+      "10-12": "40-50%",
+      "13-14": "50-60%",
+      "15-24": "> 80%"
+    }
+  },
+  "apache_ii": {
+    "name": "Acute Physiology and Chronic Health Evaluation II",
+    "note": "Simplified version - full APACHE II requires 12 physiologic variables",
+    "parameters": {
+      "temperature_rectal": {
+        "ranges": [
+          {"min": 41, "max": null, "score": 4},
+          {"min": 39, "max": 40.9, "score": 3},
+          {"min": 38.5, "max": 38.9, "score": 1},
+          {"min": 36, "max": 38.4, "score": 0},
+          {"min": 34, "max": 35.9, "score": 1},
+          {"min": 32, "max": 33.9, "score": 2},
+          {"min": 30, "max": 31.9, "score": 3},
+          {"min": null, "max": 29.9, "score": 4}
+        ]
+      },
+      "mean_arterial_pressure": {
+        "ranges": [
+          {"min": 160, "max": null, "score": 4},
+          {"min": 130, "max": 159, "score": 3},
+          {"min": 110, "max": 129, "score": 2},
+          {"min": 70, "max": 109, "score": 0},
+          {"min": 50, "max": 69, "score": 2},
+          {"min": null, "max": 49, "score": 4}
+        ]
+      },
+      "heart_rate": {
+        "ranges": [
+          {"min": 180, "max": null, "score": 4},
+          {"min": 140, "max": 179, "score": 3},
+          {"min": 110, "max": 139, "score": 2},
+          {"min": 70, "max": 109, "score": 0},
+          {"min": 55, "max": 69, "score": 2},
+          {"min": 40, "max": 54, "score": 3},
+          {"min": null, "max": 39, "score": 4}
+        ]
+      },
+      "respiratory_rate": {
+        "ranges": [
+          {"min": 50, "max": null, "score": 4},
+          {"min": 35, "max": 49, "score": 3},
+          {"min": 25, "max": 34, "score": 1},
+          {"min": 12, "max": 24, "score": 0},
+          {"min": 10, "max": 11, "score": 1},
+          {"min": 6, "max": 9, "score": 2},
+          {"min": null, "max": 5, "score": 4}
+        ]
+      },
+      "age_points": {
+        "ranges": [
+          {"min": null, "max": 44, "score": 0},
+          {"min": 45, "max": 54, "score": 2},
+          {"min": 55, "max": 64, "score": 3},
+          {"min": 65, "max": 74, "score": 5},
+          {"min": 75, "max": null, "score": 6}
+        ]
+      },
+      "chronic_health_points": {
+        "none": 0,
+        "elective_postop": 2,
+        "emergency_or_nonoperative": 5
+      }
+    },
+    "mortality_risk": {
+      "0-4": "4%",
+      "5-9": "8%",
+      "10-14": "15%",
+      "15-19": "25%",
+      "20-24": "40%",
+      "25-29": "55%",
+      "30-34": "75%",
+      "35+": "85%"
+    }
+  }
+}

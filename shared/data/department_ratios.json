@@ -1,0 +1,130 @@
+{
+  "departments": {
+    "icu": {
+      "name": "Intensive Care Unit",
+      "abbreviation": "ICU",
+      "nurse_patient_ratio": 0.5,
+      "doctor_patient_ratio": 0.125,
+      "min_nurses_day": 4,
+      "min_nurses_night": 3,
+      "min_doctors_day": 2,
+      "min_doctors_night": 1,
+      "typical_bed_count": 20,
+      "acuity_weight": 1.0,
+      "required_certifications": ["CCRN", "BLS", "ACLS"],
+      "equipment_per_bed": ["ventilator", "cardiac_monitor", "infusion_pump"]
+    },
+    "emergency": {
+      "name": "Emergency Department",
+      "abbreviation": "ED",
+      "nurse_patient_ratio": 0.25,
+      "doctor_patient_ratio": 0.1,
+      "min_nurses_day": 6,
+      "min_nurses_night": 4,
+      "min_doctors_day": 3,
+      "min_doctors_night": 2,
+      "typical_bed_count": 30,
+      "acuity_weight": 0.9,
+      "required_certifications": ["BLS", "ACLS", "TNCC"],
+      "equipment_per_bed": ["defibrillator", "crash_cart"]
+    },
+    "operating_room": {
+      "name": "Operating Room",
+      "abbreviation": "OR",
+      "nurse_patient_ratio": 1.0,
+      "doctor_patient_ratio": 1.0,
+      "min_nurses_day": 8,
+      "min_nurses_night": 2,
+      "min_doctors_day": 4,
+      "min_doctors_night": 1,
+      "typical_bed_count": 8,
+      "acuity_weight": 1.0,
+      "required_certifications": ["CNOR", "BLS", "ACLS"],
+      "equipment_per_bed": ["anesthesia_machine", "surgical_lights", "suction"]
+    },
+    "general_ward": {
+      "name": "General Ward",
+      "abbreviation": "GW",
+      "nurse_patient_ratio": 0.167,
+      "doctor_patient_ratio": 0.05,
+      "min_nurses_day": 8,
+      "min_nurses_night": 4,
+      "min_doctors_day": 2,
+      "min_doctors_night": 1,
+      "typical_bed_count": 60,
+      "acuity_weight": 0.4,
+      "required_certifications": ["BLS"],
+      "equipment_per_bed": ["vital_signs_monitor"]
+    },
+    "nicu": {
+      "name": "Neonatal Intensive Care Unit",
+      "abbreviation": "NICU",
+      "nurse_patient_ratio": 0.5,
+      "doctor_patient_ratio": 0.167,
+      "min_nurses_day": 4,
+      "min_nurses_night": 3,
+      "min_doctors_day": 2,
+      "min_doctors_night": 1,
+      "typical_bed_count": 15,
+      "acuity_weight": 1.0,
+      "required_certifications": ["RNC-NIC", "NRP", "BLS"],
+      "equipment_per_bed": ["incubator", "phototherapy", "infant_monitor"]
+    },
+    "labor_delivery": {
+      "name": "Labor & Delivery",
+      "abbreviation": "L&D",
+      "nurse_patient_ratio": 0.5,
+      "doctor_patient_ratio": 0.25,
+      "min_nurses_day": 4,
+      "min_nurses_night": 3,
+      "min_doctors_day": 2,
+      "min_doctors_night": 1,
+      "typical_bed_count": 12,
+      "acuity_weight": 0.8,
+      "required_certifications": ["RNC-OB", "NRP", "BLS"],
+      "equipment_per_bed": ["fetal_monitor", "delivery_kit"]
+    },
+    "outpatient": {
+      "name": "Outpatient Department",
+      "abbreviation": "OPD",
+      "nurse_patient_ratio": 0.067,
+      "doctor_patient_ratio": 0.04,
+      "min_nurses_day": 4,
+      "min_nurses_night": 0,
+      "min_doctors_day": 6,
+      "min_doctors_night": 0,
+      "typical_bed_count": 0,
+      "acuity_weight": 0.2,
+      "required_certifications": ["BLS"],
+      "equipment_per_bed": []
+    },
+    "radiology": {
+      "name": "Radiology Department",
+      "abbreviation": "RAD",
+      "nurse_patient_ratio": 0.1,
+      "doctor_patient_ratio": 0.067,
+      "min_nurses_day": 2,
+      "min_nurses_night": 1,
+      "min_doctors_day": 3,
+      "min_doctors_night": 1,
+      "typical_bed_count": 4,
+      "acuity_weight": 0.3,
+      "required_certifications": ["BLS", "Radiation_Safety"],
+      "equipment_per_bed": ["ct_scanner", "mri", "xray"]
+    }
+  },
+  "shift_staffing_multipliers": {
+    "day": 1.0,
+    "evening": 0.9,
+    "night": 0.7,
+    "weekend_day": 0.85,
+    "weekend_night": 0.6
+  },
+  "acuity_staffing_adjustments": {
+    "low": 0.8,
+    "normal": 1.0,
+    "elevated": 1.2,
+    "high": 1.4,
+    "critical": 1.6
+  }
+}

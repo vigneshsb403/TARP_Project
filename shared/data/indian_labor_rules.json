@@ -1,0 +1,77 @@
+{
+  "labor_rules": {
+    "max_daily_hours": 9,
+    "max_daily_hours_with_overtime": 12,
+    "max_weekly_hours": 48,
+    "overtime_limit_per_quarter": 50,
+    "min_rest_between_shifts_hours": 11,
+    "weekly_off_per_days_worked": 7,
+    "max_consecutive_night_shifts_weeks": 2,
+    "break_after_hours": 5,
+    "break_duration_minutes": 30
+  },
+  "shift_types": {
+    "day": {
+      "name": "Day Shift",
+      "start_time": "07:00",
+      "end_time": "15:00",
+      "duration_hours": 8
+    },
+    "evening": {
+      "name": "Evening Shift",
+      "start_time": "15:00",
+      "end_time": "23:00",
+      "duration_hours": 8
+    },
+    "night": {
+      "name": "Night Shift",
+      "start_time": "23:00",
+      "end_time": "07:00",
+      "duration_hours": 8
+    },
+    "day_12": {
+      "name": "Day 12-Hour",
+      "start_time": "07:00",
+      "end_time": "19:00",
+      "duration_hours": 12
+    },
+    "night_12": {
+      "name": "Night 12-Hour",
+      "start_time": "19:00",
+      "end_time": "07:00",
+      "duration_hours": 12
+    }
+  },
+  "overtime_rules": {
+    "rate_multiplier": 2.0,
+    "max_overtime_hours_per_day": 3,
+    "requires_consent": true,
+    "min_notice_hours": 24
+  },
+  "leave_types": {
+    "earned_leave": {
+      "accrual_per_month": 1.5,
+      "max_accumulation": 45,
+      "min_service_months": 12
+    },
+    "sick_leave": {
+      "annual_quota": 12,
+      "certificate_required_after_days": 2
+    },
+    "casual_leave": {
+      "annual_quota": 12,
+      "max_consecutive_days": 3
+    },
+    "maternity_leave": {
+      "duration_weeks": 26,
+      "eligibility_service_months": 80
+    }
+  },
+  "fatigue_limits": {
+    "max_consecutive_work_days": 6,
+    "warning_threshold_consecutive_days": 5,
+    "max_hours_7_day_rolling": 56,
+    "warning_threshold_7_day_hours": 48,
+    "night_shift_recovery_hours": 48
+  }
+}
